@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Study Rooms</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="page1.html">Home</a></li>
+            <li><a href="study-rooms.html">Study Rooms</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="mybookings.html">My Bookings</a></li>
+        </ul>
+    </nav>
+        <h1 id="page-title">Study Rooms</h1>
+ <h2>Avaliable Study Rooms</h2>
+    
+    <div class="search-section">
+
+    <label for="search-room">Search Rooms:</label>
+    <input type="text" id="search-room"
+           placeholder="Search by room or location">
+
+    <label for="room-filter">Filter by Room:</label>
+    <select id="room-filter">
+        <option value="all">All Rooms</option>
+        <option value="Room A">Room A</option>
+        <option value="Room B">Room B</option>
+        <option value="Room C">Room C</option>
+        <option value="Room D">Room D</option>
+    </select>
+</div>
+<p id="no-results" style="display:none;">
+    No rooms found.
+</p>
+    
+        <table id="rooms-table" border="1">
+            <tr>
+                <th>Date</th>
+                <th>Room</th>
+                <th>Capacity</th>
+                <th>Location</th>
+                <th>Avaliable Time</th>
+            </tr>
+            <tr>
+                <td>5 Oct 2026</td>
+                <td>Room D</td>
+                <td>2 Students</td>
+                <td>Library - 2nd Floor</td>
+                <td>2:00 PM - 3:00 PM</td>
+            </tr>
+            <tr>
+                <td>6 Oct 2026</td>
+                <td>Room A</td>
+                <td>4 Students</td>
+                <td>Library - 1st Floor</td>
+                <td>8:00 AM - 10:00 AM</td>
+            </tr>
+            <tr>
+                <td>6 Oct 2026</td>
+                <td>Room B</td>
+                <td>6 Students</td>
+                <td>Library - 1st Floor</td>
+                <td>2:30PM - 4:00PM</td>
+            </tr>
+            <tr>
+                <td>7 Oct 2026</td>
+                <td>Room B</td>
+                <td>5 Students</td>
+                <td>Library - 1st Floor</td>
+                <td>8:00 AM - 12:00 PM</td>
+            </tr>
+            <tr>
+                <td>7 Oct 2026</td>
+                <td>Room C</td>
+                <td>8 Students</td>
+                <td>Library - 2nd Floor</td>
+                <td>11:00AM - 2:00PM</td>
+            </tr>
+            <tr>
+                <td>7 Oct 2026</td>
+                <td>Room D</td>
+                <td>6 Students</td>
+                <td>Library - 2nd Floor</td>
+                <td>1:00 PM - 3:00 PM</td>
+            </tr>
+             <tr>
+                <td>8 Oct 2026</td>
+                <td>Room A</td>
+                <td>3 Students</td>
+                <td>Library - 1st Floor</td>
+                <td>8:00 AM - 11:00 AM</td>
+            </tr>
+            <tr>
+                <td>8 Oct 2026</td>
+                <td>Room B</td>
+                <td>6 Students</td>
+                <td>Library - 1st Floor</td>
+                <td>9:30PM - 1:00PM</td>
+            </tr>
+            <tr>
+                <td>8 Oct 2026</td>
+                <td>Room C</td>
+                <td>8 Students</td>
+                <td>Library - 2nd Floor</td>
+                <td>11:00AM - 2:00PM</td>
+            </tr>
+            <tr>
+                <td>8 Oct 2026</td>
+                <td>Room D</td>
+                <td>4 Students</td>
+                <td>Library - 2nd Floor</td>
+                <td>1:00 PM - 3:00 PM</td>
+            </tr>
+        </table>
+    <footer>
+        <p>© 2026 Study Room Booking System</p>
+    </footer>
+    <script src="rooms.js"></script>
+</body>
+</html>
