@@ -1,0 +1,2 @@
+Use of Artificial Intelligence (AI)
+We used ChatGPT as a support tool during the development of our Study Rooms Booking System. It helped us identify coding errors, understand how to fix them, and generate and improve parts of the code, including the My Bookings features. We also used it to organize the project report and improve its wording to make it clearer and more suitable for academic writing.
